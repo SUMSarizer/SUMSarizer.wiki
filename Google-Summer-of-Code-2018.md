@@ -1,9 +1,13 @@
 # About SUMSarizer
 SUMSarizer makes it easier to measure cookstove adoption. About 40% of the global population relies on burning traditional fires to cook their food. The inhaled smoke from these fires will kill about 3 million people in 2018 -- more than AIDS, malaria, and tuberculosis combined. That makes traditional cooking one of today's greatest public health crises. Improved cookstoves, which burn traditional fuels like wood and charcoal but reduce smoke emissions, have been promoted by many governments and organizations as a tool to help alleviate this crisis.
 
-The governments and organizations that promote these cookstoves want to make sure that the cookstoves are highly adopted. To measure cookstove adoption, researchers deploy stove use monitoring systems (SUMS), which are sensors that record long-term data about the temperature of the cookstoves. The data from these sensors is time-series of temperatures and timestamps that can span weeks or years. 
+The governments and organizations that promote these cookstoves want to make sure that improved cookstoves are highly adopted. To measure adoption, researchers deploy stove use monitoring systems (SUMS), which are sensors that record long-term data about the temperature of the cookstoves. The data from these sensors is time-series of temperatures and timestamps that can span weeks or years. 
 
-SUMSarizer is a tool to make simplify analyzing SUMS data. SUMS (stove use monitoring systems) is the generic name for the sensors and systems Tell the students a bit about your organization. Here’s some questions you might want to answer:
+Stakeholders want to reduce the millions or billions of temperature readings into individual cooking events. Spikes in temperature relate to cooking, but often in complex ways. Many papers have been published trying to define explicit algorithmic definitions of cooking, but there are always caveats, so these explicit algorithms almost always fall short of accurately defining cooking events. Take, for example, the chart below which shows cooking (red) and not cooking (black). Defining an explicit algorithm to reliably predict cooking events across a wide variety of stove designs and cooking techniques is very difficult. For example, in some cultural circumstances, a monotonic reduction in temperature over the 30-minute period signifies that the stove is not longer being used, but the same data in another culture may actually represent a cooking mode (e.g. very low-power simmering).
+
+SUMSarizer is a tool to simplify analyzing SUMS data from raw temperatures into cooking events.  SUMS (stove use monitoring systems) is the generic name for the sensors and systems Tell the students a bit about your organization. Here’s some questions you might want to answer:
+
+
 
 What software are you creating?
 Why is it interesting?
