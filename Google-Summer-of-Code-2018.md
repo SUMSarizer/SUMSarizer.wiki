@@ -7,32 +7,13 @@ Stakeholders want to reduce the millions or billions of temperature readings int
 
 SUMSarizer is a tool to simplify analyzing SUMS data from raw temperatures into cooking events. SUMSarizer comprises a GUI and Super Learner-powered analysis to enable coding naive users to apply supervised ensemble machine learning to the cookstove event detection problem. User "brush" a small subset of the time series data to label what they believe to be cooking, then SUMSarizer uses those labels as a training set to label the remainder of the dataset. This system is useful for generating powerful context-specific models for identifying cooking events across a variety of cultural and sensor idiosyncrasies. 
 
-Tell the students a bit about your organization. Here’s some questions you might want to answer:
+# Contacting SUMSarizer
+The best way to contact the SUMSarizer team is via email at SUMSarizer@gmail.com. The SUMSarizer mentors are located in the Pacific Standard Time timezone.
 
-What software are you creating?
-Why is it interesting?
-Who uses it?
-What languages is it written in?
-How is it going to change the world?
-Contacting MySubOrg
-IRC/Chat system URL/directions/coordinates
-Mailing list and/or forum info
-Be sure to list contact methods you actually use and will have mentors monitoring!
+#Getting Started as an Applicant
+If you are interested in working on SUMSarizer, please contact us. To get started developing SUMSarizer, clone our `develop` repository. The SUMSarizer uses the Flask framework, but if you're more interested in improving the machine learning, we use R for that.
 
-Include any special instructions/info about communicating, e.g.:
-
-What time zones are your mentors in?
-Do you prefer it if GSoC students introduce themselves first (where?) or just dive in?
-Are there any common mistakes students make when making a first impression?
-Getting Started as an Applicant
-Links to setup instructions, generally for “new developers”, goes here. Some suggested things to answer:
-
-Where is the link to a setup guide for new developers?
-Are there any unusual libraries/applications that need to be installed first?
-What type of source control do you use? (include links to help and setup guides!)
-What’s the process for submitting your first bug fix?
-Where should students look to find easy bugs to try out?
-Writing your GSoC application
+# Writing your GSoC application
 Links to (and advice about) applications and the application template goes here. Remind your students that your sub-org name must be in the title of their applications! As a sub org, all students will submit an application to the umbrella org.
 
 Here’s a link to the master Summer of Code Student Template for DIAL Open Source Center.
