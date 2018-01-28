@@ -22,25 +22,25 @@ Here are some ideas for the 2018 GSoC.
 
 ## Import arbitrary time series data into SUMSarizer
 
-***Skills:*** Flash, Python, Postgres
+**Skills:** Flash, Python, Postgres
 
-***Difficulty:*** easy
+**Difficulty:** easy
 
-***Description:*** currently SUMSarizer is only setup to import data from a particular and very-common model of SUMS (the Maxim iButton). We would like to improve the data importing interface to ingest data from other common SUMS models and arbitrary time series data. This involves building a library of how to parse files (usually CSVs) based on SUMS make and model, then importing those data into the SUMSarizer database.
+**Description:** currently SUMSarizer is only setup to import data from a particular and very-common model of SUMS (the Maxim iButton). We would like to improve the data importing interface to ingest data from other common SUMS models and arbitrary time series data. This involves building a library of how to parse files (usually CSVs) based on SUMS make and model, then importing those data into the SUMSarizer database.
 
 ## Output summary files and figures of cooking events in addition to point-wise predictions
 
-***Skills:*** Flash, Python, Postgres, D3, R
+**Skills:** Flash, Python, Postgres, D3, R
 
-***Difficulty:*** moderate
+**Difficulty:** moderate
 
-***Description:*** SUMSarizer outputs the probability that any particular temperature sample represents cooking. However, many users of SUMSarizer want summary tables that show the cookstove, start time, and duration of all runs of contiguous positive classifications ("events"). If you work on this project, you will work on making SUMSarizer's outputs more useful by creating summary tables and plots that make SUMSarizer's outputs more useful to a stakeholder that is non-technical.
+**Description:** SUMSarizer outputs the probability that any particular temperature sample represents cooking. However, many users of SUMSarizer want summary tables that show the cookstove, start time, and duration of all runs of contiguous positive classifications ("events"). If you work on this project, you will work on making SUMSarizer's outputs more useful by creating summary tables and plots that make SUMSarizer's outputs more useful to a stakeholder that is non-technical.
 
 ## Implement Super Learner 3 in SUMSarizer
 
-***Skills:*** R, Python, Postgres
+**Skills:** R, Python, Postgres
 
-***Difficulty:*** difficult
+**Difficulty:** difficult
 
-***Description:*** SUMSarizer uses an older implementation of Super Learner that does not accommodate multi-stage learning very well. For example, Stage 1 learning establishes the probability that any individual temperature observation is cooking without regard to the status of its neighbors, then Stage 2 aggregates islands of observations into the probability of a multi-sample event using information from Stage 1. [Super Learner 3](https://github.com/jeremyrcoyle/sl3) implements this kind of multi-stage learning explicitly.
+**Description:** SUMSarizer uses an older implementation of Super Learner that does not accommodate multi-stage learning very well. For example, Stage 1 learning establishes the probability that any individual temperature observation is cooking without regard to the status of its neighbors, then Stage 2 aggregates islands of observations into the probability of a multi-sample event using information from Stage 1. [Super Learner 3](https://github.com/jeremyrcoyle/sl3) implements this kind of multi-stage learning explicitly.
 
