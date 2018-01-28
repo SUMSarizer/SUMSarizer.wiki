@@ -4,8 +4,9 @@ There are not very many strict requirements for Google Summer of Code Ideas page
 
 Note: In the past, many orgs have been rejected because their ideas pages were offline when Google checked. Make sure your ideas page is hosted somewhere that Google’s Open Source Programs Office will be able to access when they check!
 
-About MySubOrg
-Tell the students a bit about your organization. Here’s some questions you might want to answer:
+# About SUMSarizer
+About 40% of the global population relies on burning traditional fires to cook their food. The inhaled smoke from these fires will kill about 3 million people in 2018 -- more than AIDS, malaria, and tuberculosis combined. That makes traditional cooking one of today's greatest public health crises
+SUMSarizer is a tool to make simplify analyzing SUMS data. SUMS (stove use monitoring systems) is the generic name for the sensors and systems Tell the students a bit about your organization. Here’s some questions you might want to answer:
 
 What software are you creating?
 Why is it interesting?
