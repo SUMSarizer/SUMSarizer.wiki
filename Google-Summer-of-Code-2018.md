@@ -5,6 +5,8 @@ The governments and organizations that promote these cookstoves want to make sur
 
 Stakeholders want to reduce the millions or billions of temperature readings into individual cooking events. Spikes in temperature relate to cooking, but often in complex ways. Many papers have been published trying to define explicit algorithmic definitions of cooking, but there are always caveats, so these explicit algorithms almost always fall short of accurately defining cooking events. Take, for example, the chart below which shows cooking (red) and not cooking (black). Defining an explicit algorithm to reliably predict cooking events across a wide variety of stove designs and cooking techniques is very difficult. For example, in some cultural circumstances, a monotonic reduction in temperature over the 30-minute period signifies that the stove is not longer being used, but the same data in another culture may actually represent a cooking mode (e.g. very low-power simmering).
 
+![Cooking labels](https://github.com/SUMSarizer/SUMSarizer/blob/master/static/img/sample_labels.png)
+
 SUMSarizer is a tool to simplify analyzing SUMS data from raw temperatures into cooking events. SUMSarizer comprises a GUI and Super Learner-powered analysis to enable coding naive users to apply supervised ensemble machine learning to the cookstove event detection problem. User "brush" a small subset of the time series data to label what they believe to be cooking, then SUMSarizer uses those labels as a training set to label the remainder of the dataset. This system is useful for generating powerful context-specific models for identifying cooking events across a variety of cultural and sensor idiosyncrasies. 
 
 # Contacting SUMSarizer
