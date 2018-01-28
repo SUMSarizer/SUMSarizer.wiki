@@ -10,7 +10,7 @@ SUMSarizer is a tool to simplify analyzing SUMS data from raw temperatures into 
 # Contacting SUMSarizer
 The best way to contact the SUMSarizer team is via email at SUMSarizer@gmail.com. The SUMSarizer mentors are located in the Pacific Standard Time timezone.
 
-#Getting Started as an Applicant
+# Getting Started as an Applicant
 If you are interested in working on SUMSarizer, please contact us. To get started developing SUMSarizer, clone our `develop` repository. The SUMSarizer uses the Flask framework, but if you're more interested in improving the machine learning, we use R for that.
 
 # Writing your GSoC application
