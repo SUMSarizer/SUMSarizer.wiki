@@ -17,8 +17,13 @@ If you are interested in working on SUMSarizer, please contact us. To get starte
 Please submit your [application](http://docs.osc.dial.community/en/latest/soc-template-student.html#soc-template-student) to the DIAL Open-Source center and reference SUMSarizer in the title of your application!
 
 Here’s a link to the master Summer of Code Student Template for DIAL Open Source Center.
-20xx Project Ideas
-NOTE: You should usually have at least a couple of project ideas, ranging in difficulty from beginner to expert. Please do try to have at least one, preferably several beginner tasks: GSoC gets a lot of students with minimal open source experience who feel very discouraged (and sometimes even complain to Google) if orgs don’t any have projects at their level.
+# 2018 Project Ideas
+Here are some ideas for the 2018 GSoC.
+## Import arbitrary time series data into SUMSarizer
+Skills: Flash and Python
+Difficulty: easy
+Description: currently SUMSarizer is only setup to import data from a particular and very-common model of SUMS (the Maxim iButton). We would like to improve the data importing interface to ingest data from other common SUMS models and arbitrary time series data. This involves building a library of how to parse files (usually CSVs) based on SUMS make and model, then importing those data into the SUMSarizer database.
+
 
 1. Project “Name”
 Project description: Make sure you have a high-level description that any student can understand, as well as deeper details.
