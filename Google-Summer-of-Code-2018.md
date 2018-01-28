@@ -1,11 +1,8 @@
-Important: Please make sure you’ve reviewed our Summer of Code @ DIAL Open Source Center documentation before starting your ideas page.
-
-There are not very many strict requirements for Google Summer of Code Ideas pages, but there are some things that students often ask us for. This page is intended as a starting template for organizations so you don’t forget those things.
-
-Note: In the past, many orgs have been rejected because their ideas pages were offline when Google checked. Make sure your ideas page is hosted somewhere that Google’s Open Source Programs Office will be able to access when they check!
-
 # About SUMSarizer
-About 40% of the global population relies on burning traditional fires to cook their food. The inhaled smoke from these fires will kill about 3 million people in 2018 -- more than AIDS, malaria, and tuberculosis combined. That makes traditional cooking one of today's greatest public health crises
+SUMSarizer makes it easier to measure cookstove adoption. About 40% of the global population relies on burning traditional fires to cook their food. The inhaled smoke from these fires will kill about 3 million people in 2018 -- more than AIDS, malaria, and tuberculosis combined. That makes traditional cooking one of today's greatest public health crises. Improved cookstoves, which burn traditional fuels like wood and charcoal but reduce smoke emissions, have been promoted by many governments and organizations as a tool to help alleviate this crisis.
+
+The governments and organizations that promote these cookstoves want to make sure that the cookstoves are highly adopted. To measure cookstove adoption, researchers deploy stove use monitoring systems (SUMS), which are sensors that record long-term data about the temperature of the cookstoves. The data from these sensors is time-series of temperatures and timestamps that can span weeks or years. 
+
 SUMSarizer is a tool to make simplify analyzing SUMS data. SUMS (stove use monitoring systems) is the generic name for the sensors and systems Tell the students a bit about your organization. Here’s some questions you might want to answer:
 
 What software are you creating?
