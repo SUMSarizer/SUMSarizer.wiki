@@ -30,7 +30,7 @@ Here are some ideas for the 2018 GSoC.
 
 **Contact:** Danny Wilson
 
-**Description:** currently SUMSarizer is only setup to import data from a particular and very-common model of SUMS (the Maxim iButton). We would like to improve the data importing interface to ingest data from other common SUMS models and arbitrary time series data. This involves building a library of how to parse files (usually CSVs) based on SUMS make and model, then importing those data into the SUMSarizer database.
+**Description:** currently SUMSarizer is only setup to import data from a particular and very-common model of SUMS (the [Maxim iButton](https://www.maximintegrated.com/en/products/ibutton/ibuttons/thermochron.cfm)). We would like to improve the data importing interface to ingest data from other common SUMS models and arbitrary time series data. This involves building a library of how to parse files (usually CSVs) based on SUMS make and model, then importing those data into the SUMSarizer database.
 
 ## Output summary files and figures of cooking events in addition to point-wise predictions
 
