@@ -16,9 +16,8 @@ You can contact SUMSarizer's team through our forum [here](https://forum.osc.dia
 If you are interested in working on SUMSarizer, please contact us. To get started developing SUMSarizer, clone our `develop` repository. The SUMSarizer uses the Flask framework, but if you're more interested in improving the machine learning, we use R for that.
 
 # Writing your GSoC application
-Please use the GSoC website to submit your application to the DIAL Open Source Center, and remember to reference SUMSarizer in the title of your application!
+Please use the GSoC website to submit your application to the DIAL Open Source Center, and remember to reference SUMSarizer in the title of your [application](https://summerofcode.withgoogle.com/)!
 
-Here’s a link to the master Summer of Code Student Template for DIAL Open Source Center.
 # 2018 Project Ideas
 Here are some ideas for the 2018 GSoC.
 
